@@ -48,6 +48,9 @@ This script is designed to **streamline Windows 11** by removing unnecessary app
 - Disables **suggested content** in the Start Menu
 - Applies registry tweaks for a **cleaner, more minimal interface**
 
+### Extras you MIGHT find useful
+
+- Gives Users pf the Script an Option to Replace Edge with a other Browser like Firefox, Floorp and Vivaldi
 ---
 
 ## 🎯 Why Use This Script?
@@ -62,7 +65,7 @@ This script is **tested and refined** to provide the following benefits:
 ---
 
 ## 📜 Requirements
-- **Windows 11** (Tested on versions 21H2, 22H2, 23H2,24H2 and 25H2 Powershell 5.1 or later** (Included by default in Windows 11 (I Recommend Powershell 7)
+- **Windows 11** (Tested on versions 21H2, 22H2, 23H2,24H2.25H2 and 26H2! Powershell 5.1 or later** (Included by default in Windows 11 (I Recommend Powershell 7)
 - **Administrator privileges** (Required to run the script)
 
 ---
