@@ -50,7 +50,7 @@ This script is designed to **streamline Windows 11** by removing unnecessary app
 
 ### Extras you MIGHT find useful
 
-- Gives Users pf the Script an Option to Replace Edge with a other Browser like Firefox, Floorp and Vivaldi
+- Gives Users of the Script an Option to Replace Edge with a other Browser like Firefox, Floorp and Vivaldi
 ---
 
 ## 🎯 Why Use This Script?
