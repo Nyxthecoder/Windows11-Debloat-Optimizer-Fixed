@@ -78,5 +78,5 @@ This script is **tested and refined** to provide the following benefits:
    ```powershell
    git clone https://github.com/Nyxthecoder/Windows11-Debloat-Optimizer-Fixed.git
    cd Windows11-Debloat-Optimizer-Fixed
-
+   ./Windows11-Debloat-Optimizer-Fixed.ps1 
 
